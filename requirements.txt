@@ -1,0 +1,9 @@
+# Install CUDA PyTorch FIRST (inside the activated venv):
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu126
+# Then:
+#   pip install -r requirements.txt
+pandas
+matplotlib
+opencv-python>=4.8.0
+numpy>=1.24.0
+ultralytics==8.4.215

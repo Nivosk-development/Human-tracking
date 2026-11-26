@@ -1,0 +1,35 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE files
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated outputs
+Output/
+output/
+runs/
+*.mp4
+*.avi
+
+# Dataset
+Dataset/
+dataset/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
